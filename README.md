@@ -4,6 +4,10 @@
 
 ![MOODROBE 실행 화면](./public/screenshot.png)
 
+## 서비스 바로가기
+
+https://virtual-closet-red.vercel.app/
+
 ## 주요 기능
 
 - 옷 사진 업로드 및 이름, 카테고리, 색상, 계절 태그 등록
